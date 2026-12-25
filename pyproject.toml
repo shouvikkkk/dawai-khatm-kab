@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dawai-khatm-kab"
+version = "0.1.0"
+description = "Count the tablets in hand and get the exact run-out date, reorder date and one chemist shopping list for the family."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+dawai = "dawai.cli:main"
+
+[tool.setuptools]
+packages = ["dawai"]
