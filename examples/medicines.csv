@@ -1,0 +1,5 @@
+person,medicine,tablets_in_hand,pattern,strip_size,price_per_strip,expiry,schedule,taken_today
+Papa,Example BP tablet 5mg,23,1-0-1,10,85,08/2027,daily,1
+Mummy,Example sugar tablet 500mg,40,1-0-1,15,62,03/2027,daily,0
+Papa,Example weekly tablet,6,1-0-0,4,120,11/2027,Mon,0
+Dadi,Example half tablet,9,1/2-0-1/2,10,45,06/2027,daily,0
